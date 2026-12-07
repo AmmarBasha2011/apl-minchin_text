@@ -1,0 +1,20 @@
+{
+  "name": "minchin_text",
+  "package": "minchin.text",
+  "version": "1.0.0",
+  "title": "مكتبة minchin_text — مكتبة minchin للغة APL للغة APL",
+  "description": "مكتبة minchin للغة APL. كلمات عربية للغة APL تلف حزمة minchin.",
+  "entry": "minchin_text_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "minchin.text"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "minchin_text"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-minchin_text"
+}
